@@ -394,7 +394,7 @@ async function send() {
     var res = await fetch(ENDPOINT, {
       method:'POST',
       headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiKey,'api-key':apiKey},
-      body: JSON.stringify({model:'gpt-4.1', input: chatHistory.map(function(m){return {role:m.role,content:m.content};})} )
+      body: JSON.stringify({model:'gpt-4o', input: chatHistory.map(function(m){return {role:m.role,content:m.content};})} )
     });
     if (!res.ok) {
       var err = await res.json().catch(function(){return {};});
